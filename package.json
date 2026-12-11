@@ -1,0 +1,15 @@
+{
+  "name": "agency-crm",
+  "version": "1.0.0",
+  "description": "Agency Marketing CRM with Light/Dark theme, Gantt/Kanban Tasks, Ads Manager, Saudi Calendar, Reports & Google Workspace Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "convex": "^1.51.2"
+  }
+}
